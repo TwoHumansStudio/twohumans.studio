@@ -23,39 +23,36 @@
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
   <link rel="canonical" href="https://twohumans.studio/">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header" id="top">
+  <header class="site-header">
     <div class="nav-shell">
       <a href="#top" class="brand-lockup" aria-label="TwoHumans Studio">
-        <img src="assets/images/founders-avatar.webp" alt="TwoHumans Studio" class="brand-avatar" width="32" height="32">
+        <img src="assets/images/favicon-64.png" alt="" class="brand-avatar" width="32" height="32">
         <span class="brand-name" data-i18n="brand.name">TwoHumans Studio</span>
       </a>
 
-      <nav class="nav-links" aria-label="Primary">
+      <nav class="nav-links" aria-label="Primary" data-label="nav.label">
         <a href="#works" data-i18n="nav.works">Works</a>
         <a href="#studio" data-i18n="nav.studio">Studio</a>
         <a href="#links" data-i18n="nav.links">Links</a>
       </nav>
 
-      <div class="lang-switch" role="group" aria-label="Language">
+      <div class="lang-switch" role="group" aria-label="Language" data-label="nav.language">
         <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
         <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">中文</button>
       </div>
     </div>
   </header>
 
-  <main>
+  <main id="top">
     <!-- Hero -->
     <section class="hero">
       <div class="hero-stage">
         <img
           src="assets/images/studio-hero.webp"
-          alt="Orange and Lin working at a lamp-lit studio desk"
+          alt="Orange and Lin working at a lamp-lit studio desk" data-alt="hero.alt"
           class="hero-art"
           width="1920"
           height="1080"
@@ -71,14 +68,15 @@
             Games and tools, built with AI.
           </p>
           <p class="hero-sub" data-i18n="hero.sub">
-            Two humans — Orange (CEO) and Lin (CTO). Everyone else is on a monthly subscription.
+            Two humans on staff, Orange (CEO) and Lin (CTO). Everyone else is on a monthly subscription.
           </p>
           <div class="hero-cta-row">
-            <a href="#works" class="btn btn-primary" data-i18n="hero.ctaPrimary">
-              Play BALLISTIC GP
+            <a href="https://ballistic.linsama.com/" class="btn btn-primary">
+              <svg aria-hidden="true" viewBox="0 0 16 16" width="15" height="15" fill="currentColor"><path d="M3 2.6a1 1 0 0 1 1.5-.9l9 5.4a1 1 0 0 1 0 1.8l-9 5.4a1 1 0 0 1-1.5-.9z"/></svg>
+              <span data-i18n="hero.ctaPrimary">Play BALLISTIC GP</span>
             </a>
-            <a href="#studio" class="btn btn-ghost-light" data-i18n="hero.ctaSecondary">
-              About
+            <a href="#works" class="btn btn-ghost-light" data-i18n="hero.ctaSecondary">
+              View game
             </a>
           </div>
         </div>
@@ -88,30 +86,32 @@
     <!-- Works -->
     <section class="works-section" id="works">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">01</span>
+        <div class="section-head">
+          <span class="eyebrow" aria-hidden="true">01</span>
           <h2 class="section-title" data-i18n="works.heading">Works</h2>
         </div>
 
-        <article class="flagship-card reveal">
+        <article class="flagship-card">
           <div class="flagship-media">
             <div class="media-stage" id="media-stage">
-              <img
-                id="stage-image"
-                src="assets/images/ballistic-cover.webp"
-                alt="BALLISTIC GP"
-                class="stage-visual"
-                width="1440"
-                height="810"
-              >
+              <a href="https://ballistic.linsama.com/" id="stage-link">
+                <img
+                  id="stage-image"
+                  src="assets/images/ballistic-cover.webp"
+                  alt="BALLISTIC GP"
+                  class="stage-visual"
+                  width="1440"
+                  height="810"
+                  loading="lazy"
+                >
+              </a>
               <video
                 id="stage-video"
                 class="stage-visual"
                 muted
-                loop
+                controls
                 playsinline
                 preload="none"
-                poster="assets/images/ballistic-cover.webp"
                 hidden
               >
                 <source src="assets/media/ballistic-preview.mp4" type="video/mp4">
@@ -119,20 +119,20 @@
             </div>
 
             <div class="media-bar">
-              <div class="media-tabs" role="tablist" aria-label="BALLISTIC GP media">
-                <button type="button" class="media-tab is-active" role="tab" aria-selected="true" data-media="cover" data-i18n="game.tab.cover">
+              <div class="media-tabs" role="group" aria-label="BALLISTIC GP media" data-label="game.media">
+                <button type="button" class="media-tab is-active" aria-pressed="true" data-media="cover" data-i18n="game.tab.cover">
                   Key Art
                 </button>
-                <button type="button" class="media-tab" role="tab" aria-selected="false" data-media="sunport" data-i18n="game.tab.sunport">
-                  Sunport
+                <button type="button" class="media-tab" aria-pressed="false" data-media="sunport" data-i18n="game.tab.sunport">
+                  Sunlit Harbor
                 </button>
-                <button type="button" class="media-tab" role="tab" aria-selected="false" data-media="canyon" data-i18n="game.tab.canyon">
-                  Red Canyon
+                <button type="button" class="media-tab" aria-pressed="false" data-media="canyon" data-i18n="game.tab.canyon">
+                  Ember Canyon
                 </button>
-                <button type="button" class="media-tab" role="tab" aria-selected="false" data-media="aurora" data-i18n="game.tab.aurora">
-                  Lake Aurora
+                <button type="button" class="media-tab" aria-pressed="false" data-media="aurora" data-i18n="game.tab.aurora">
+                  Aurora Lake
                 </button>
-                <button type="button" class="media-tab" role="tab" aria-selected="false" data-media="clip" id="tab-clip" data-i18n="game.tab.clip">
+                <button type="button" class="media-tab" aria-pressed="false" data-media="clip" data-i18n="game.tab.clip">
                   Gameplay
                 </button>
               </div>
@@ -146,13 +146,11 @@
             <div class="game-meta-line">
               <span class="meta-tag" data-i18n="game.tag.genre">3D Marble Racing</span>
               <span class="meta-sep" aria-hidden="true">/</span>
-              <span class="meta-tag">WebGL</span>
-              <span class="meta-sep" aria-hidden="true">/</span>
               <span class="meta-tag" data-i18n="game.tag.free">Free to Play</span>
             </div>
 
             <h3 class="game-title">
-              <span data-i18n="game.title">BALLISTIC GP</span>
+              <a href="https://ballistic.linsama.com/" data-i18n="game.title">BALLISTIC GP</a>
               <span class="game-subtitle" data-i18n="game.subtitle">弹射狂飙</span>
             </h3>
 
@@ -161,7 +159,7 @@
             </p>
 
             <p class="game-desc" data-i18n="game.desc">
-              15 marbles with distinct abilities, 3 laps against 11 rivals. Race solo, matchmake online, or open a 2–12 player private room.
+              Pick a marble, fire out of a cannon and use your special ability to pass your friends before the third lap ends.
             </p>
 
             <dl class="game-stats">
@@ -175,58 +173,33 @@
               </div>
               <div class="stat-item">
                 <dt data-i18n="game.stat3.label">Players</dt>
-                <dd data-i18n="game.stat3.val">1–12 Online</dd>
+                <dd data-i18n="game.stat3.val">Up to 12</dd>
               </div>
             </dl>
 
             <div class="game-actions">
-              <a
-                href="https://www.crazygames.com/game/ballistic-gp"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-primary"
-                data-i18n="game.cta.crazygames"
-              >
-                Play on CrazyGames <span aria-hidden="true">↗</span>
-              </a>
-              <a
-                href="https://ballistic.linsama.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-outline-light"
-                data-i18n="game.cta.web"
-              >
-                Web Edition <span aria-hidden="true">↗</span>
-              </a>
+              <a class="btn btn-primary" href="https://ballistic.linsama.com/"><span data-i18n="game.cta.web">Play in browser</span> ↗</a>
+              <a class="btn btn-outline-light" href="https://www.taptap.cn/app/1204829">TapTap ↗</a>
+              <a class="btn btn-outline-light" href="https://www.crazygames.com/game/ballistic-gp">CrazyGames ↗</a>
             </div>
-
-            <p class="game-platform-note" data-i18n="game.platformNote">
-              Also available on TapTap (弹射狂飙).
-            </p>
           </div>
         </article>
-
-        <div class="next-release reveal">
-          <span class="next-index">02</span>
-          <span class="next-title" data-i18n="next.title">Unannounced Project</span>
-          <span class="next-status" data-i18n="next.status">In Development</span>
-        </div>
       </div>
     </section>
 
     <!-- Studio -->
     <section class="studio-section" id="studio">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow eyebrow-warm">02</span>
+        <div class="section-head">
+          <span class="eyebrow eyebrow-warm" aria-hidden="true">02</span>
           <h2 class="section-title section-title-dark" data-i18n="studio.heading">Studio</h2>
         </div>
 
-        <div class="studio-layout reveal">
+        <div class="studio-layout">
           <figure class="portrait-frame">
             <img
               src="assets/images/founders-avatar.webp"
-              alt="Orange and Lin"
+              alt="Orange and Lin" data-alt="studio.alt"
               class="portrait-img"
               width="640"
               height="640"
@@ -239,7 +212,7 @@
               Small team. High bar.
             </p>
             <p class="studio-detail" data-i18n="studio.detail">
-              We use AI to close the production gap, keeping humans on the decisions that actually determine how good a game feels.
+              We love watching marble races. We wanted to steer one of those marbles ourselves, so we made BALLISTIC GP.
             </p>
 
             <dl class="roster-table">
@@ -267,12 +240,12 @@
     <!-- Links -->
     <section class="channels-section" id="links">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow eyebrow-warm">03</span>
+        <div class="section-head">
+          <span class="eyebrow eyebrow-warm" aria-hidden="true">03</span>
           <h2 class="section-title section-title-dark" data-i18n="find.heading">Links</h2>
         </div>
 
-        <div class="channel-grid reveal">
+        <div class="channel-grid">
           <a href="https://x.com/TwoHumansStudio" target="_blank" rel="noopener noreferrer" class="channel-card">
             <div class="channel-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
@@ -299,7 +272,7 @@
             <span class="channel-arrow" aria-hidden="true">↗</span>
           </a>
 
-          <button type="button" class="channel-card channel-copy" id="copy-xhs" data-copy="TwoHumans">
+          <a class="channel-card" href="https://www.xiaohongshu.com/user/profile/698e71530000000021012668" target="_blank" rel="noopener noreferrer">
             <div class="channel-icon channel-icon-red" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <rect x="3" y="4" width="18" height="16" rx="4"/>
@@ -310,18 +283,18 @@
               <span class="channel-name" data-i18n="find.xhsName">RedNote</span>
               <span class="channel-handle">TwoHumans</span>
             </div>
-            <span class="channel-copy-badge" id="xhs-copy-label" data-i18n="find.copy">Copy</span>
-          </button>
+            <span class="channel-arrow" aria-hidden="true">↗</span>
+          </a>
 
-          <a href="https://github.com/TwoHumansStudio" target="_blank" rel="noopener noreferrer" class="channel-card">
+          <a href="https://www.douyin.com/user/MS4wLjABAAAADc3g8bZFUHmQgBkl0mACTxtWmfexNuwJOTpFtaONlmR-wCyNsF97BXM6YqW5fJRU" target="_blank" rel="noopener noreferrer" class="channel-card">
             <div class="channel-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
-                <path d="M12 .5A12 12 0 0 0 8.2 23.9c.6.1.8-.26.8-.58v-2.1c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.69.83.57A12 12 0 0 0 12 .5Z"/>
+                <path d="M14 3h3c.2 2.6 1.7 4.1 4 4.5v3.3a8.1 8.1 0 0 1-4-1.2V16a6.5 6.5 0 1 1-7-6.5v3.3a3.2 3.2 0 1 0 3.7 3.2V3Z"/>
               </svg>
             </div>
             <div class="channel-body">
-              <span class="channel-name">GitHub</span>
-              <span class="channel-handle">TwoHumansStudio</span>
+              <span class="channel-name" data-i18n="find.douyin">Douyin</span>
+              <span class="channel-handle">两只人类工作室</span>
             </div>
             <span class="channel-arrow" aria-hidden="true">↗</span>
           </a>
@@ -333,7 +306,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span class="footer-brand">© 2027 TwoHumans Studio</span>
-      <span class="footer-domain">twohumans.studio</span>
+      <a class="footer-domain" href="https://github.com/TwoHumansStudio/twohumans.studio">GitHub ↗</a>
     </div>
   </footer>
 
