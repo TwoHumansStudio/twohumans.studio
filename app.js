@@ -1,146 +1,112 @@
 (() => {
   const I18N = {
     en: {
-      pageTitle: "TwoHumans Studio — Two Humans, Monthly AI Staff",
-      pageDesc: "We build fun, useful products with AI. CEO Orange & CTO Lin. Everyone else is on a monthly subscription.",
+      pageTitle: "TwoHumans Studio",
+      pageDesc: "Games and tools, built with AI. Two humans: Orange (CEO) and Lin (CTO). Everyone else is on a monthly subscription.",
       "brand.name": "TwoHumans Studio",
       "nav.works": "Works",
-      "nav.studio": "The Humans",
-      "nav.find": "Find Us",
-      "hero.kicker": "TWO HUMANS · MONTHLY AI STAFF",
-      "hero.title": "Two humans.<br>Everyone else is on a monthly plan.",
-      "hero.lead": "We build fun, useful products with AI. CEO Orange brings the bug net. CTO Lin writes the code.",
+      "nav.studio": "Studio",
+      "nav.links": "Links",
+      "hero.title": "TwoHumans Studio",
+      "hero.lead": "Games and tools, built with AI.",
+      "hero.sub": "Two humans — Orange (CEO) and Lin (CTO). Everyone else is on a monthly subscription.",
       "hero.ctaPrimary": "Play BALLISTIC GP",
-      "hero.ctaSecondary": "Meet the desk",
-      "works.eyebrow": "RELEASE 01",
-      "works.heading": "What we’ve shipped",
-      "game.tab.cover": "Cover",
-      "game.tab.sunport": "01 Sunport",
-      "game.tab.canyon": "02 Red Canyon",
-      "game.tab.aurora": "03 Lake Aurora",
-      "game.tab.clip": "▶ 10s Clip",
-      "game.cap.cover": "BALLISTIC GP · Three-lap 3D marble racing in the browser",
-      "game.cap.sunport": "Sunport · Bounce off pink spring walls straight into the cannon",
-      "game.cap.canyon": "Red Canyon · Plunge 42 meters down canyon curves",
-      "game.cap.aurora": "Lake Aurora · Hold the inside line across glowing ice",
-      "game.cap.clip": "In-game clip · Recorded in Three.js WebGL",
+      "hero.ctaSecondary": "Studio",
+      "works.heading": "Works",
+      "game.tab.cover": "Key Art",
+      "game.tab.sunport": "Sunport",
+      "game.tab.canyon": "Red Canyon",
+      "game.tab.aurora": "Lake Aurora",
+      "game.tab.clip": "Gameplay",
+      "game.cap.cover": "3D marble racing in the browser.",
+      "game.cap.sunport": "Sunport — pink spring walls into the cannon.",
+      "game.cap.canyon": "Red Canyon — 42-meter drop into high-speed bends.",
+      "game.cap.aurora": "Lake Aurora — low-grip ice, tight inside lines.",
+      "game.cap.clip": "Captured in-engine (Three.js / WebGL).",
       "game.tag.genre": "3D Marble Racing",
-      "game.tag.free": "Free in Browser",
+      "game.tag.free": "Free to Play",
       "game.title": "BALLISTIC GP",
       "game.subtitle": "弹射狂飙",
-      "game.desc": "Ever watched a marble race and wished you could steer one? Pick one of 15 marbles—each with its own ability—beat 11 rivals across 3 laps, and cross the finish line wearing a tiny crown.",
-      "game.stat1.label": "Marbles",
-      "game.stat1.val": "15 unique abilities",
-      "game.stat2.label": "Tracks",
-      "game.stat2.val": "3 themed courses",
-      "game.stat3.label": "Multiplayer",
-      "game.stat3.val": "Solo, online & 2–12p rooms",
-      "game.cta.crazygames": "Play on CrazyGames <span class='arrow' aria-hidden='true'>↗</span>",
-      "game.cta.web": "Web Edition <span class='arrow' aria-hidden='true'>↗</span>",
-      "game.platformNote": "Also on TapTap (search 弹射狂飙). Bots fill empty slots in private rooms.",
-      "next.badge": "ON THE WORKBENCH",
-      "next.text": "More small games and genuinely useful AI tools are taking shape on this desk. Follow our build logs while they’re still messy.",
-      "next.link": "Follow @TwoHumansStudio ↗",
-      "studio.eyebrow": "THE STUDIO",
-      "studio.heading": "Two humans at the desk",
-      "studio.lead": "Small enough to ship on a whim, stubborn enough to polish the tiny crown on a racing marble.",
-      "studio.photoCaption": "Left: CEO Orange · Right: CTO Lin",
-      "orange.name": "Orange",
-      "orange.bio": "Product instincts, taste check, final calls—and always ready with a butterfly net to catch whatever bug landed on the CTO’s glasses.",
-      "lin.name": "Lin",
-      "lin.bio": "Writes the code, tunes the physics, orchestrates the AI teammates, and pretends not to notice the ladybug sitting on his frames.",
-      "receipt.subtitle": "STAFF ROSTER · NON-HUMAN",
-      "receipt.item1": "Code & Architecture",
-      "receipt.item2": "Concept Art & Visuals",
-      "receipt.item3": "3D Shaders & Audio",
-      "receipt.item4": "Copy & Bilingual Edits",
-      "receipt.item5": "3 AM Bug Hunting",
-      "receipt.monthly": "Monthly",
-      "receipt.humansLabel": "HUMANS ON PAYROLL",
-      "receipt.aiLabel": "OTHER MEMBERS",
-      "receipt.aiVal": "AUTO-RENEW",
-      "receipt.statusLabel": "DESK LAMP",
-      "receipt.statusVal": "ON",
-      "receipt.foot": "“Everyone else is on a monthly subscription.”",
-      "find.eyebrow": "FIND US",
-      "find.heading": "Say hi around the internet",
+      "game.hook": "You’ve seen marble races. Now you’re the marble.",
+      "game.desc": "15 marbles with distinct abilities, 3 laps against 11 rivals. Race solo, matchmake online, or open a 2–12 player private room.",
+      "game.stat1.label": "Roster",
+      "game.stat1.val": "15 Marbles",
+      "game.stat2.label": "Courses",
+      "game.stat2.val": "3 Tracks",
+      "game.stat3.label": "Players",
+      "game.stat3.val": "1–12 Online",
+      "game.cta.crazygames": "Play on CrazyGames <span aria-hidden='true'>↗</span>",
+      "game.cta.web": "Web Edition <span aria-hidden='true'>↗</span>",
+      "game.platformNote": "Also available on TapTap (弹射狂飙).",
+      "next.title": "Unannounced Project",
+      "next.status": "In Development",
+      "studio.heading": "Studio",
+      "studio.statement": "Two humans making games and tools we actually want to play.",
+      "studio.detail": "Small team, fast calls. AI carries the production weight; we focus on direction, game feel, and the details worth remembering.",
+      "roster.orange.name": "Orange",
+      "roster.orange.focus": "Product & Direction",
+      "roster.lin.name": "Lin",
+      "roster.lin.focus": "Engineering & Design",
+      "roster.ai.name": "Rest of Team",
+      "roster.ai.focus": "Monthly subscription",
+      "find.heading": "Links",
       "find.xhsName": "RedNote",
-      "find.xhsHandle": "TwoHumans",
       "find.copy": "Copy",
       "find.copied": "Copied",
-      "footer.note": "twohumans.studio · 2 humans, 1 desk lamp, a few monthly subscriptions.",
-      bugTally: (n) => (window.innerWidth <= 520 ? `×${n}` : `Bugs caught: ${n}`),
     },
     zh: {
       pageTitle: "两只人类工作室 — TwoHumans Studio",
-      pageDesc: "本工作室专注于用 AI 做一些好玩、实用的产品。现有两只人类，CEO 橙子和 CTO 林工。其他成员按月续费。",
+      pageDesc: "用 AI 做一些好玩、实用的产品。现有两只人类，CEO 橙子和 CTO 林工。其他成员按月续费。",
       "brand.name": "两只人类工作室",
       "nav.works": "作品",
       "nav.studio": "工作室",
-      "nav.find": "找我们",
-      "hero.kicker": "两只人类 · 其余按月续费",
-      "hero.title": "现有两只人类，<br>其他成员按月续费。",
-      "hero.lead": "专注于用 AI 做一些好玩、实用的产品。CEO 橙子拿着捕虫网，CTO 林工守着电脑。",
+      "nav.links": "联系",
+      "hero.title": "两只人类工作室",
+      "hero.lead": "用 AI 做一些好玩、实用的产品。",
+      "hero.sub": "现有两只人类，CEO 橙子和 CTO 林工。其他成员按月续费。",
       "hero.ctaPrimary": "玩《弹射狂飙》",
-      "hero.ctaSecondary": "看看工位",
-      "works.eyebrow": "作品 01",
-      "works.heading": "已经端上桌的",
-      "game.tab.cover": "封面",
-      "game.tab.sunport": "01 晴湾港",
-      "game.tab.canyon": "02 赤岩峡谷",
-      "game.tab.aurora": "03 极光冰湖",
-      "game.tab.clip": "▶ 10秒实机",
-      "game.cap.cover": "《弹射狂飙》BALLISTIC GP · 打开浏览器就能跑的 3D 弹珠竞速",
-      "game.cap.sunport": "晴湾港 · 借粉色弹簧墙一弹，正好对准炮口起飞",
-      "game.cap.canyon": "赤岩峡谷 · 一口气俯冲 42 米，弯道里见真章",
-      "game.cap.aurora": "极光冰湖 · 在冰面上早点打方向，守住内线别滑出去",
-      "game.cap.clip": "实机片段 · Three.js WebGL 实时渲染",
+      "hero.ctaSecondary": "关于我们",
+      "works.heading": "作品",
+      "game.tab.cover": "主视觉",
+      "game.tab.sunport": "晴湾港",
+      "game.tab.canyon": "赤岩峡谷",
+      "game.tab.aurora": "极光冰湖",
+      "game.tab.clip": "实机片段",
+      "game.cap.cover": "打开浏览器即玩的 3D 弹珠竞速。",
+      "game.cap.sunport": "晴湾港 — 借粉色弹簧墙变向，直冲炮口。",
+      "game.cap.canyon": "赤岩峡谷 — 42 米落差，高速俯冲。",
+      "game.cap.aurora": "极光冰湖 — 低抓地力冰面，抢占内线。",
+      "game.cap.clip": "实机录制（Three.js / WebGL）。",
       "game.tag.genre": "3D 弹珠竞速",
       "game.tag.free": "免费即玩",
       "game.title": "弹射狂飙",
       "game.subtitle": "BALLISTIC GP",
-      "game.desc": "看弹珠比赛的时候，有没有想过自己操控其中一颗？15 颗各带绝活的弹珠，3 圈跑赢另外 11 位对手——要是最后一个弯被人超了，伸出藤蔓钩住它，再戴着小王冠冲线。",
-      "game.stat1.label": "特色球手",
-      "game.stat1.val": "15 颗各带技能",
-      "game.stat2.label": "主题赛场",
-      "game.stat2.val": "3 条风格赛道",
-      "game.stat3.label": "联机玩法",
-      "game.stat3.val": "单人、匹配与 2–12 人好友房",
-      "game.cta.crazygames": "在 CrazyGames 玩 <span class='arrow' aria-hidden='true'>↗</span>",
-      "game.cta.web": "打开网页版 <span class='arrow' aria-hidden='true'>↗</span>",
-      "game.platformNote": "也可在 TapTap 搜索「弹射狂飙」免费玩；好友房没坐满会由电脑补齐。",
-      "next.badge": "工作台上",
-      "next.text": "更多好玩的小游戏和顺手的 AI 工具还在打磨。想看半成品和踩坑过程，来我们主页蹲着。",
-      "next.link": "去 X 找 @TwoHumansStudio ↗",
-      "studio.eyebrow": "关于我们",
-      "studio.heading": "桌子后面就这两位",
-      "studio.lead": "小到想到什么就能立刻开工，较真到非要给冲线的弹珠戴上一顶小王冠。",
-      "studio.photoCaption": "左：CEO 橙子 · 右：CTO 林工",
-      "orange.name": "橙子",
-      "orange.bio": "负责拍板、把关审美、决定下一个做什么——以及随时举着捕虫网，帮林工抓停在眼镜框上的 Bug。",
-      "lin.name": "林工",
-      "lin.bio": "负责写代码、调物理手感、指挥按月续费的 AI 队友，以及假装没看见眼镜上那只七星瓢虫。",
-      "receipt.subtitle": "花名册 · 非人类编外成员",
-      "receipt.item1": "写代码与架构搭架子",
-      "receipt.item2": "概念图与视觉美术",
-      "receipt.item3": "3D 着色器与音效",
-      "receipt.item4": "中英文案与润色",
-      "receipt.item5": "凌晨三点一起排 Bug",
-      "receipt.monthly": "按月续费",
-      "receipt.humansLabel": "在编人类",
-      "receipt.aiLabel": "其他成员",
-      "receipt.aiVal": "自动续费",
-      "receipt.statusLabel": "台灯状态",
-      "receipt.statusVal": "亮着",
-      "receipt.foot": "“现有两只人类，其他成员按月续费。”",
-      "find.eyebrow": "找我们",
-      "find.heading": "在这些地方能碰到我们",
+      "game.hook": "看过弹珠比赛吧？这回你就是那颗弹珠。",
+      "game.desc": "15 颗各带技能的弹珠，3 圈决胜，跑赢另外 11 位对手。支持单人、在线匹配，以及 2–12 人好友房。",
+      "game.stat1.label": "球手",
+      "game.stat1.val": "15 颗",
+      "game.stat2.label": "赛道",
+      "game.stat2.val": "3 条",
+      "game.stat3.label": "联机",
+      "game.stat3.val": "1–12 人",
+      "game.cta.crazygames": "在 CrazyGames 玩 <span aria-hidden='true'>↗</span>",
+      "game.cta.web": "网页版 <span aria-hidden='true'>↗</span>",
+      "game.platformNote": "同步上线 TapTap（搜索「弹射狂飙」）。",
+      "next.title": "未公开项目",
+      "next.status": "开发中",
+      "studio.heading": "工作室",
+      "studio.statement": "两只人类，做自己真正想玩的东西。",
+      "studio.detail": "规模很小，决策很快。大部分执行交给 AI，我们只盯方向、手感和最后那点让人记住的细节。",
+      "roster.orange.name": "橙子",
+      "roster.orange.focus": "产品与审美",
+      "roster.lin.name": "林工",
+      "roster.lin.focus": "工程与设计",
+      "roster.ai.name": "其他成员",
+      "roster.ai.focus": "按月续费",
+      "find.heading": "联系",
       "find.xhsName": "小红书",
-      "find.xhsHandle": "TwoHumans",
-      "find.copy": "复制号",
+      "find.copy": "复制",
       "find.copied": "已复制",
-      "footer.note": "twohumans.studio · 两只人类，一盏台灯，若干按月续费的队友。",
-      bugTally: (n) => (window.innerWidth <= 520 ? `×${n}` : `已抓 ${n} 只 Bug`),
     },
   };
 
@@ -154,7 +120,6 @@
 
   let currentLang = "en";
   let currentMedia = "cover";
-  let bugsCaught = 0;
 
   const langButtons = document.querySelectorAll(".lang-btn");
   const stageImage = document.getElementById("stage-image");
@@ -162,9 +127,6 @@
   const stageCaption = document.getElementById("stage-caption");
   const mediaTabs = document.querySelectorAll(".media-tab");
   const tabClip = document.getElementById("tab-clip");
-  const ladybug = document.getElementById("ladybug");
-  const bugCounter = document.getElementById("bug-counter");
-  const bugCountText = document.getElementById("bug-count-text");
   const copyXhs = document.getElementById("copy-xhs");
   const xhsCopyLabel = document.getElementById("xhs-copy-label");
 
@@ -173,8 +135,7 @@
       const saved = localStorage.getItem("twohumans_lang");
       if (saved === "en" || saved === "zh") return saved;
     } catch (_) {}
-    const browserLang = (navigator.language || "").toLowerCase();
-    return browserLang.startsWith("zh") ? "zh" : "en";
+    return (navigator.language || "").toLowerCase().startsWith("zh") ? "zh" : "en";
   }
 
   function applyLang(lang) {
@@ -198,10 +159,6 @@
     });
 
     updateCaption();
-    if (bugsCaught > 0) {
-      bugCountText.textContent = dict.bugTally(bugsCaught);
-    }
-
     try {
       localStorage.setItem("twohumans_lang", currentLang);
     } catch (_) {}
@@ -236,19 +193,17 @@
         stageImage.classList.add("is-fading");
         stageImage.src = item.src;
         stageImage.onload = () => stageImage.classList.remove("is-fading");
-        setTimeout(() => stageImage.classList.remove("is-fading"), 240);
+        setTimeout(() => stageImage.classList.remove("is-fading"), 220);
       }
     }
     updateCaption();
   }
 
-  // Preload gallery track images for instant tab switching
   ["sunport", "canyon", "aurora"].forEach((key) => {
     const pre = new Image();
     pre.src = MEDIA_ITEMS[key].src;
   });
 
-  // Hide clip tab gracefully if preview video is unavailable
   fetch("assets/media/ballistic-preview.mp4", { method: "HEAD" })
     .then((res) => {
       if (!res.ok && tabClip) tabClip.hidden = true;
@@ -265,31 +220,6 @@
     btn.addEventListener("click", () => applyLang(btn.dataset.lang));
   });
 
-  // Playful ladybug catch Easter egg
-  if (ladybug) {
-    const spots = [
-      { right: "9%", top: "24%" },
-      { right: "22%", top: "19%" },
-      { right: "14%", top: "34%" },
-      { right: "32%", top: "26%" },
-    ];
-
-    ladybug.addEventListener("click", () => {
-      bugsCaught += 1;
-      ladybug.classList.add("is-caught");
-      bugCounter.hidden = false;
-      bugCountText.textContent = I18N[currentLang].bugTally(bugsCaught);
-
-      setTimeout(() => {
-        const next = spots[bugsCaught % spots.length];
-        ladybug.style.right = next.right;
-        ladybug.style.top = next.top;
-        ladybug.classList.remove("is-caught");
-      }, 900);
-    });
-  }
-
-  // Copy Xiaohongshu ID
   if (copyXhs) {
     let resetTimer = null;
     copyXhs.addEventListener("click", async () => {
@@ -317,7 +247,6 @@
     });
   }
 
-  // Gentle scroll reveal
   const reveals = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
     const observer = new IntersectionObserver(
